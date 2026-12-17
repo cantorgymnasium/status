@@ -1,7 +1,7 @@
 url: https://mail.cantorgymnasium.de/SOGo/
-status: up
-code: 200
-responseTime: 373
-lastUpdated: 2026-12-17T02:54:39.863Z
+status: down
+code: 401
+responseTime: 452
+lastUpdated: 2026-12-17T19:55:14.743Z
 startTime: 2023-10-24T13:23:38.522Z
 generator: Upptime <https://github.com/upptime/upptime>
