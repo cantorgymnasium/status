@@ -8,6 +8,10 @@ sites:
     url: https://mail.cantorgymnasium.de/
   - name: SOGo Webmail
     url: https://mail.cantorgymnasium.de/SOGo/
+    expectedStatusCodes:
+      - 200
+      - 201
+      - 401
   - name: Nextcloud
     url: https://cloud.cantorgymnasium.de/
   - name: Nextcloud AIO Interface
